@@ -1,0 +1,273 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+
+/* Sticky Navigation Bar */
+.navbar {
+    background-color: #1b2533;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    font-weight: bold;
+    color: #ffae42;
+}
+
+.navbar-brand:hover {
+    color: white;
+}
+
+.nav-link {
+    color: white;
+    margin: 0 10px;
+}
+
+.nav-link:hover {
+    color: #ffae42;
+}
+
+.get-started-btn {
+    background-color: #ff8c00;
+    color: white;
+    padding: 8px 18px;
+    margin-left: 10px;
+}
+ #btnnav {
+    background-color: #009dff;
+    color: white;
+    padding: 8px 18px;
+    margin-left: 10px;
+}
+
+.get-started-btn:hover {
+    background-color: #e07800;
+    color: white;
+}
+
+
+/* Home Section */
+/* Home Section */
+.hero-section {
+    background-color: #202b3c;
+    color: white;
+    padding: 30px 0;
+}
+
+.hero-section h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hero-section h3 {
+    color: #ffae42;
+    margin-bottom: 10px;
+}
+
+.hero-section p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.main-btn {
+    background-color: #ff8c00;
+    color: white;
+    padding: 12px 25px;
+    font-weight: bold;
+}
+
+.main-btn:hover {
+    background-color: #e07800;
+    color: white;
+}
+/* Food Image */
+.food-image {
+    width: 100%;
+    text-align: center;
+    margin-top: 0;
+}
+
+.food-image img {
+    width: 100%;
+    max-width: 500px;
+    height: 450px;
+    object-fit: contain;
+    border-radius: 20px;
+    display: block;
+    margin: auto;
+}
+
+
+/* About Section */
+.about-section {
+    padding: 70px 0;
+    background-color: white;
+}
+
+.about-section h2,
+.features-section h2,
+.roles-section h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.about-section h2 span,
+.features-section h2 span,
+.roles-section h2 span {
+    color: #ff8c00;
+}
+
+.about-section p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+
+/* Features Section */
+.features-section {
+    padding: 70px 0;
+    background-color: #f1f3f5;
+}
+
+.section-description {
+    margin-bottom: 40px;
+    font-size: 16px;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.feature-card h4 {
+    color: #202b3c;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    line-height: 1.7;
+}
+
+
+/* Role Selection Section */
+.roles-section {
+    padding: 70px 0;
+    background-color: white;
+}
+
+.role-card {
+    background-color: #f8f9fa;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.role-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.role-card h4 {
+    font-weight: bold;
+    color: #202b3c;
+    margin-bottom: 15px;
+}
+
+.role-card p {
+    line-height: 1.7;
+    min-height: 55px;
+}
+
+.role-btn {
+    background-color: #202b3c;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+
+.role-btn:hover {
+    background-color: #ff8c00;
+    color: white;
+}
+
+
+/* Footer */
+.footer {
+    background-color: #202b3c;
+    color: white;
+    padding: 35px 0 15px;
+}
+
+.footer h4 {
+    color: #ffae42;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    margin-bottom: 10px;
+}
+
+.copyright {
+    font-size: 14px;
+    color: #cccccc;
+    margin-top: 20px;
+}
+
+
+/* Responsive Design */
+/* @media (max-width: 768px) {
+
+    .hero-section {
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+    .food-image {
+        margin-top: 35px;
+    }
+
+    .get-started-btn {
+        display: inline-block;
+        margin: 10px 0;
+    }
+} */

@@ -1,0 +1,239 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+
+/* Navbar */
+
+.preference-navbar {
+    background-color: #1b2533;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    color: #ffae42 !important;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.dashboard-link {
+    background-color: #ff8c00;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+}
+
+.dashboard-link:hover {
+    background-color: #e07800;
+    color: white;
+}
+
+
+/* Main Container */
+
+.preference-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+
+/* Page Heading */
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.page-heading h2 {
+    color: #1b2533;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #777;
+}
+
+
+/* Meal Heading */
+
+.meal-heading {
+    color: #1b2533;
+    font-weight: bold;
+    margin-top: 35px;
+    margin-bottom: 18px;
+    padding-left: 12px;
+    border-left: 5px solid #ffae42;
+}
+
+
+/* Food Cards */
+
+.food-card {
+    background-color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Food Details */
+
+.form-check-input {
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    background-color: #ff8c00;
+    border-color: #ff8c00;
+}
+
+.form-check-label {
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.food-price {
+    color: #e07800;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+.food-description {
+    color: #777;
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+
+/* Quantity */
+
+.quantity-label {
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.quantity-input {
+    width: 110px;
+}
+
+
+/* No Items Message */
+
+.no-items {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    color: #777;
+}
+
+
+/* Special Instructions */
+
+.instructions-section {
+    margin-top: 35px;
+    margin-bottom: 25px;
+}
+
+.instructions-section label {
+    font-weight: bold;
+    color: #1b2533;
+    margin-bottom: 10px;
+}
+
+.instructions-section textarea {
+    border-radius: 8px;
+}
+
+
+/* Estimated Total */
+
+.total-card {
+    background-color: #1b2533;
+    color: white;
+    padding: 22px;
+    border-radius: 12px;
+    margin-top: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.total-card h5 {
+    margin-bottom: 12px;
+}
+
+.total-card h4 {
+    color: #ffae42;
+    font-weight: bold;
+}
+
+
+/* Submit Button */
+
+.submit-section {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.save-btn {
+    background-color: #ff8c00;
+    color: white;
+    padding: 12px 30px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+}
+
+.save-btn:hover {
+    background-color: #e07800;
+    color: white;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 576px) {
+
+    .preference-container {
+        width: 94%;
+    }
+
+    .page-heading h2 {
+        font-size: 23px;
+    }
+
+    .food-card {
+        padding: 15px;
+    }
+
+    .dashboard-link {
+        padding: 7px 12px;
+    }
+
+}

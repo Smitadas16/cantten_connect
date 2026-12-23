@@ -1,0 +1,122 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Registration Section */
+.registration-section {
+    min-height: 100vh;
+    padding: 50px 15px;
+}
+
+/* Registration Card */
+.registration-card {
+    background-color: white;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Header */
+.registration-header {
+    background-color: #202b3c;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+.registration-header h3 {
+    color: #ffae42;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Card Body */
+.registration-body {
+    padding: 30px;
+}
+
+/* Labels */
+.form-label {
+    color: #202b3c;
+    font-weight: bold;
+}
+
+/* Input Fields */
+.form-control,
+.form-select {
+    padding: 11px;
+    border-radius: 7px;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #ff8c00;
+    box-shadow: 0 0 0 0.2rem rgba(255, 140, 0, 0.15);
+}
+
+/* Register Button */
+.register-btn {
+    background-color: #ff8c00;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+    border: none;
+    border-radius: 7px;
+}
+
+.register-btn:hover {
+    background-color: #e07800;
+    color: white;
+}
+
+/* Login Link */
+.login-link {
+    color: #ff8c00;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-link:hover {
+    color: #202b3c;
+    text-decoration: underline;
+}
+
+/* Validation Messages */
+#strength,
+#confirm_message {
+   display: block;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    position: relative;
+    clear: both;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    .registration-body {
+        padding: 20px;
+    }
+
+    .registration-section {
+        padding: 25px 12px;
+    }
+}
+/* Validation Messages */
+.validation-message {
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 6px;
+}

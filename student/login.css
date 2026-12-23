@@ -1,0 +1,156 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+
+/* Navbar */
+
+.login-navbar {
+    background-color: #1b2533;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: #ffae42 !important;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.register-btn {
+    background-color: #ff8c00;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+}
+
+.register-btn:hover {
+    background-color: #e07800;
+    color: white;
+}
+
+
+/* Login Container */
+
+.login-container {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+
+/* Login Card */
+
+.login-card {
+    width: 100%;
+    max-width: 450px;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Login Header */
+
+.login-header {
+    background-color: #1b2533;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.login-header h3 {
+    color: #ffae42;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.login-header p {
+    margin-bottom: 0;
+    color: #e0e0e0;
+}
+
+
+/* Login Body */
+
+.login-body {
+    padding: 30px;
+}
+
+.form-label {
+    font-weight: bold;
+    color: #1b2533;
+}
+
+.form-control {
+    padding: 11px;
+    border-radius: 7px;
+}
+
+.form-control:focus {
+    border-color: #ffae42;
+    box-shadow: 0 0 0 0.2rem rgba(255, 174, 66, 0.2);
+}
+
+
+/* Login Button */
+
+.login-btn {
+    background-color: #ff8c00;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+    border: none;
+    border-radius: 7px;
+}
+
+.login-btn:hover {
+    background-color: #e07800;
+    color: white;
+}
+
+
+/* Register Section */
+
+.register-section {
+    text-align: center;
+    margin-top: 25px;
+    color: #666;
+}
+
+.register-section a {
+    color: #e07800;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-section a:hover {
+    text-decoration: underline;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 576px) {
+
+    .login-card {
+        max-width: 100%;
+    }
+
+    .login-body {
+        padding: 22px;
+    }
+
+}

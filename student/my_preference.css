@@ -1,0 +1,187 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+
+/* Navbar */
+
+.preference-navbar {
+    background-color: #1b2533;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    color: #ffae42 !important;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.dashboard-link {
+    background-color: #ff8c00;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+}
+
+.dashboard-link:hover {
+    background-color: #e07800;
+    color: white;
+}
+
+
+/* Main Container */
+
+.preferences-container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+
+/* Page Heading */
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.page-heading h2 {
+    color: #1b2533;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #777;
+}
+
+
+/* Preferences Card */
+
+.preferences-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Table */
+
+.preferences-table {
+    margin-bottom: 10px;
+    vertical-align: middle;
+}
+
+.preferences-table thead {
+    background-color: #1b2533;
+    color: white;
+}
+
+.preferences-table thead th {
+    background-color: #1b2533;
+    color: white;
+    padding: 15px;
+    white-space: nowrap;
+}
+
+.preferences-table tbody td {
+    padding: 14px;
+}
+
+.preferences-table tbody tr:hover {
+    background-color: #fff7eb;
+}
+
+.price {
+    color: #e07800;
+    font-weight: bold;
+}
+
+
+/* No Preferences */
+
+.no-preferences {
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.no-preferences h5 {
+    color: #1b2533;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.no-preferences p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.save-preference-btn {
+    background-color: #ff8c00;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+.save-preference-btn:hover {
+    background-color: #e07800;
+    color: white;
+}
+
+
+/* Back Button */
+
+.back-section {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.back-btn {
+    background-color: #ff8c00;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+}
+
+.back-btn:hover {
+    background-color: #e07800;
+    color: white;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 576px) {
+
+    .preferences-container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .preferences-card {
+        padding: 12px;
+    }
+
+    .page-heading h2 {
+        font-size: 23px;
+    }
+
+}

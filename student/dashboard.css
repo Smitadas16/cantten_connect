@@ -1,0 +1,163 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+
+/* Navigation Bar */
+.cc-navbar {
+    background-color: #1b2533;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    font-weight: bold;
+    color: #ffae42;
+}
+
+.navbar-brand:hover {
+    color: white;
+}
+
+
+/* Profile Icon */
+.profile-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #ff8c00;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.profile-icon:hover {
+    background-color: white;
+    color: #202b3c;
+}
+
+
+/* Logout Button */
+.logout-btn {
+    background-color: #ff8c00;
+    color: white;
+    padding: 8px 18px;
+}
+
+.logout-btn:hover {
+    background-color: #e07800;
+    color: white;
+}
+
+
+/* Dashboard Section */
+.dashboard-container {
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.dashboard-card {
+    background-color: white;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+}
+
+
+/* Welcome Section */
+.welcome-section h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #202b3c;
+    margin-bottom: 20px;
+}
+
+.welcome-section h4 {
+    color: #ff8c00;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.welcome-section p {
+    font-size: 16px;
+    color: #666;
+}
+
+
+/* Dashboard Actions */
+.dashboard-actions h4,
+.student-info h4 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #202b3c;
+    margin-bottom: 15px;
+}
+
+.dashboard-btn {
+    background-color: #ff8c00;
+    color: white;
+    padding: 12px 22px;
+    font-weight: bold;
+}
+
+.dashboard-btn:hover {
+    background-color: #e07800;
+    color: white;
+}
+
+
+/* Student Information */
+.student-info {
+    background-color: #f8f9fa;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.student-info p {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.student-info strong {
+    color: #202b3c;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .dashboard-container {
+        margin-top: 30px;
+    }
+
+    .welcome-section h2 {
+        font-size: 25px;
+    }
+
+    .dashboard-btn {
+        width: 100%;
+    }
+
+}
